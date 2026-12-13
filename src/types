@@ -1,0 +1,17 @@
+import { stringify } from './../node_modules/postcss/lib/postcss.d';
+export type Role = 'primary' | 'secondary' | 'accent' | 'background' | 'text'
+
+export interface Color {
+    id: number
+    role: Role
+    label: string
+    hex: string
+}
+
+export interface Palette {
+    id: number
+    title: string
+    colors: Color[]
+    createdAt: number
+}
+
